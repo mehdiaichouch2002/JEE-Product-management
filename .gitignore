@@ -1,0 +1,18 @@
+# Build output
+target/
+
+# Compiled / packaged artifacts
+*.class
+*.war
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# OS
+.DS_Store
